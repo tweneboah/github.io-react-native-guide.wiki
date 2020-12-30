@@ -10,3 +10,5 @@ Finally, open the browser window that was open
 ```js
 const a = 5
 ```
+
+* Go to [Go to](https://github.com/tweneboah/github.io-react-native-guide/wiki/what's-react-native)
